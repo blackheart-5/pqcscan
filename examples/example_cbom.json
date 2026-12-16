@@ -1,0 +1,150 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "metadata": {
+    "timestamp": "2026-12-16T15:53:17.800983+00:00",
+    "tools": [
+      {
+        "name": "PQCScan",
+        "version": "1.0"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "name": "RSA-2048",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "algorithmProperties": {
+          "primitive": "pke/signature",
+          "parameterSetIdentifier": "2048",
+          "quantumVulnerable": true
+        },
+        "oid": "sha256WithRSAEncryption (sha256)"
+      },
+      "evidence": {
+        "source": "github.com:443",
+        "subject": "CN=github.com"
+      },
+      "properties": [
+        {
+          "name": "risk_score",
+          "value": "60"
+        },
+        {
+          "name": "nist_replacement",
+          "value": "ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "name": "RSA-2048",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "algorithmProperties": {
+          "primitive": "pke/signature",
+          "parameterSetIdentifier": "2048",
+          "quantumVulnerable": true
+        },
+        "oid": "sha256WithRSAEncryption (sha256)"
+      },
+      "evidence": {
+        "source": "api.github.com:443",
+        "subject": "CN=*.github.com"
+      },
+      "properties": [
+        {
+          "name": "risk_score",
+          "value": "60"
+        },
+        {
+          "name": "nist_replacement",
+          "value": "ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "name": "RSA-2048",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "algorithmProperties": {
+          "primitive": "pke/signature",
+          "parameterSetIdentifier": "2048",
+          "quantumVulnerable": true
+        },
+        "oid": "sha256WithRSAEncryption (sha256)"
+      },
+      "evidence": {
+        "source": "pypi.org:443",
+        "subject": "CN=pypi.org"
+      },
+      "properties": [
+        {
+          "name": "risk_score",
+          "value": "60"
+        },
+        {
+          "name": "nist_replacement",
+          "value": "ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "name": "RSA-2048",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "algorithmProperties": {
+          "primitive": "pke/signature",
+          "parameterSetIdentifier": "2048",
+          "quantumVulnerable": true
+        },
+        "oid": "sha256WithRSAEncryption (sha256)"
+      },
+      "evidence": {
+        "source": "files.pythonhosted.org:443",
+        "subject": "CN=*.pythonhosted.org"
+      },
+      "properties": [
+        {
+          "name": "risk_score",
+          "value": "60"
+        },
+        {
+          "name": "nist_replacement",
+          "value": "ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "name": "RSA-2048",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "algorithmProperties": {
+          "primitive": "pke/signature",
+          "parameterSetIdentifier": "2048",
+          "quantumVulnerable": true
+        },
+        "oid": "sha256WithRSAEncryption (sha256)"
+      },
+      "evidence": {
+        "source": "registry.npmjs.org:443",
+        "subject": "CN=*.npmjs.org"
+      },
+      "properties": [
+        {
+          "name": "risk_score",
+          "value": "60"
+        },
+        {
+          "name": "nist_replacement",
+          "value": "ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures"
+        }
+      ]
+    }
+  ]
+}

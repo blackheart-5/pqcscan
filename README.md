@@ -70,6 +70,15 @@ Requires Python 3.9+ and the `cryptography` package (`pip install cryptography`)
 three locally generated certificates (RSA-2048, a deliberately weak RSA-1024, and
 EC P-256) in `sample_certs/`. `dashboard.png` is a screenshot of the HTML report.
 
+## Example: real-host scan (`examples/`)
+
+`examples/` holds a live run against five public HTTPS endpoints — github.com,
+api.github.com, pypi.org, files.pythonhosted.org and registry.npmjs.org. Every one
+serves an RSA-2048 certificate over TLS 1.3, so all five are flagged
+quantum-vulnerable and mapped to their ML-KEM / ML-DSA replacements. See
+`examples/example_run.txt`, `examples/example_cbom.json`, `examples/example_report.html`
+and `examples/example_dashboard.png`.
+
 ## Files
 
 | File | Role |

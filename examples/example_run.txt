@@ -1,0 +1,50 @@
+# Real run: PQCScan against five public HTTPS endpoints, 2026-12-16.
+# Command: python3 pqcscan.py --hosts github.com api.github.com pypi.org files.pythonhosted.org registry.npmjs.org
+
+==============================================================================
+PQCScan - cryptographic inventory and quantum-risk report
+==============================================================================
+
+CERTIFICATES / TLS ENDPOINTS
+
+  github.com:443
+    key         : RSA-2048   signature: sha256WithRSAEncryption (sha256)
+    TLS         : TLSv1.3   expires: 2027-01-14
+    risk        : 60/100   [QUANTUM-VULNERABLE]
+    replace with: ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures
+       - RSA is broken by Shor's algorithm on a quantum computer
+
+  api.github.com:443
+    key         : RSA-2048   signature: sha256WithRSAEncryption (sha256)
+    TLS         : TLSv1.3   expires: 2027-01-14
+    risk        : 60/100   [QUANTUM-VULNERABLE]
+    replace with: ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures
+       - RSA is broken by Shor's algorithm on a quantum computer
+
+  pypi.org:443
+    key         : RSA-2048   signature: sha256WithRSAEncryption (sha256)
+    TLS         : TLSv1.3   expires: 2027-01-14
+    risk        : 60/100   [QUANTUM-VULNERABLE]
+    replace with: ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures
+       - RSA is broken by Shor's algorithm on a quantum computer
+
+  files.pythonhosted.org:443
+    key         : RSA-2048   signature: sha256WithRSAEncryption (sha256)
+    TLS         : TLSv1.3   expires: 2027-01-14
+    risk        : 60/100   [QUANTUM-VULNERABLE]
+    replace with: ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures
+       - RSA is broken by Shor's algorithm on a quantum computer
+
+  registry.npmjs.org:443
+    key         : RSA-2048   signature: sha256WithRSAEncryption (sha256)
+    TLS         : TLSv1.3   expires: 2027-01-14
+    risk        : 60/100   [QUANTUM-VULNERABLE]
+    replace with: ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures
+       - RSA is broken by Shor's algorithm on a quantum computer
+
+==============================================================================
+Summary: 5 certificate(s) scanned, 5 quantum-vulnerable; 0 quantum-vulnerable primitive(s) in code.
+==============================================================================
+
+Wrote CBOM  -> examples/example_cbom.json
+Wrote HTML  -> examples/example_report.html
