@@ -1,0 +1,96 @@
+{
+  "bomFormat": "CycloneDX",
+  "specVersion": "1.6",
+  "metadata": {
+    "timestamp": "2026-12-16T15:24:10.207320+00:00",
+    "tools": [
+      {
+        "name": "PQCScan",
+        "version": "1.0"
+      }
+    ]
+  },
+  "components": [
+    {
+      "type": "cryptographic-asset",
+      "name": "RSA-2048",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "algorithmProperties": {
+          "primitive": "pke/signature",
+          "parameterSetIdentifier": "2048",
+          "quantumVulnerable": true
+        },
+        "oid": "sha256WithRSAEncryption (sha256)"
+      },
+      "evidence": {
+        "source": "rsa2048.pem",
+        "subject": "CN=modern.example.com"
+      },
+      "properties": [
+        {
+          "name": "risk_score",
+          "value": "60"
+        },
+        {
+          "name": "nist_replacement",
+          "value": "ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "name": "RSA-1024",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "algorithmProperties": {
+          "primitive": "pke/signature",
+          "parameterSetIdentifier": "1024",
+          "quantumVulnerable": true
+        },
+        "oid": "sha256WithRSAEncryption (sha256)"
+      },
+      "evidence": {
+        "source": "rsa1024.pem",
+        "subject": "CN=legacy.example.com"
+      },
+      "properties": [
+        {
+          "name": "risk_score",
+          "value": "80"
+        },
+        {
+          "name": "nist_replacement",
+          "value": "ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures"
+        }
+      ]
+    },
+    {
+      "type": "cryptographic-asset",
+      "name": "ECDSA secp256r1",
+      "cryptoProperties": {
+        "assetType": "related-crypto-material",
+        "algorithmProperties": {
+          "primitive": "pke/signature",
+          "parameterSetIdentifier": "256",
+          "quantumVulnerable": true
+        },
+        "oid": "ecdsa-with-SHA256 (sha256)"
+      },
+      "evidence": {
+        "source": "ecp256.pem",
+        "subject": "CN=ec.example.com"
+      },
+      "properties": [
+        {
+          "name": "risk_score",
+          "value": "60"
+        },
+        {
+          "name": "nist_replacement",
+          "value": "ML-KEM (FIPS 203) for ECDH, ML-DSA (FIPS 204) for ECDSA"
+        }
+      ]
+    }
+  ]
+}

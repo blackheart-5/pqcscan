@@ -1,0 +1,24 @@
+<!DOCTYPE html><html><head><meta charset="utf-8">
+<title>PQCScan report</title>
+<style>
+body{font-family:-apple-system,Segoe UI,Roboto,sans-serif;margin:2rem;color:#222}
+h1{font-size:1.4rem} h2{font-size:1.05rem;margin-top:1.6rem}
+table{border-collapse:collapse;width:100%;margin-top:.5rem;font-size:.86rem}
+th,td{border:1px solid #ddd;padding:.45rem .6rem;text-align:left}
+th{background:#f5f5f7} .kpi{display:inline-block;background:#f5f5f7;border-radius:8px;
+padding:.7rem 1.1rem;margin-right:.8rem} .kpi b{font-size:1.5rem;display:block}
+</style></head><body>
+<h1>PQCScan - cryptographic inventory and quantum-risk report</h1>
+<div class="kpi"><b>3</b>certificates scanned</div>
+<div class="kpi"><b style="color:#c0392b">3</b>quantum-vulnerable</div>
+<div class="kpi"><b>0</b>code primitives flagged</div>
+<h2>Certificates / TLS endpoints</h2>
+<table><tr><th>Source</th><th>Public key</th><th>Signature</th><th>TLS</th>
+<th>Risk</th><th>NIST replacement</th></tr><tr><td>rsa1024.pem</td><td>RSA-1024</td><td>sha256WithRSAEncryption (sha256)</td><td>n/a</td><td style='color:#c0392b;font-weight:600'>80/100</td><td>ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures</td></tr><tr><td>rsa2048.pem</td><td>RSA-2048</td><td>sha256WithRSAEncryption (sha256)</td><td>n/a</td><td style='color:#c0392b;font-weight:600'>60/100</td><td>ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures</td></tr><tr><td>ecp256.pem</td><td>ECDSA secp256r1</td><td>ecdsa-with-SHA256 (sha256)</td><td>n/a</td><td style='color:#c0392b;font-weight:600'>60/100</td><td>ML-KEM (FIPS 203) for ECDH, ML-DSA (FIPS 204) for ECDSA</td></tr></table>
+<h2>Source-code crypto usage</h2>
+<table><tr><th>Primitive</th><th>Occurrences</th><th>Class</th></tr></table>
+<p style="color:#888;font-size:.78rem;margin-top:1.5rem">Harvest-now-decrypt-later:
+data encrypted with the vulnerable algorithms above can be captured today and
+decrypted once a cryptographically relevant quantum computer exists, so inventory
+and migration planning start now. PQCScan classifies algorithms; it does not break them.</p>
+</body></html>

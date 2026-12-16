@@ -1,0 +1,34 @@
+==============================================================================
+PQCScan - cryptographic inventory and quantum-risk report
+==============================================================================
+
+CERTIFICATES / TLS ENDPOINTS
+
+  rsa1024.pem
+    key         : RSA-1024   signature: sha256WithRSAEncryption (sha256)
+    TLS         : n/a   expires: 2027-12-16
+    risk        : 80/100   [QUANTUM-VULNERABLE]
+    replace with: ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures
+       - RSA is broken by Shor's algorithm on a quantum computer
+       - RSA key 1024 bits is below the 2048-bit minimum
+
+  rsa2048.pem
+    key         : RSA-2048   signature: sha256WithRSAEncryption (sha256)
+    TLS         : n/a   expires: 2027-12-16
+    risk        : 60/100   [QUANTUM-VULNERABLE]
+    replace with: ML-KEM (FIPS 203) for key transport, ML-DSA (FIPS 204) for signatures
+       - RSA is broken by Shor's algorithm on a quantum computer
+
+  ecp256.pem
+    key         : ECDSA secp256r1   signature: ecdsa-with-SHA256 (sha256)
+    TLS         : n/a   expires: 2027-12-16
+    risk        : 60/100   [QUANTUM-VULNERABLE]
+    replace with: ML-KEM (FIPS 203) for ECDH, ML-DSA (FIPS 204) for ECDSA
+       - EC is broken by Shor's algorithm on a quantum computer
+
+==============================================================================
+Summary: 3 certificate(s) scanned, 3 quantum-vulnerable; 0 quantum-vulnerable primitive(s) in code.
+==============================================================================
+
+Wrote CBOM  -> sample_cbom.json
+Wrote HTML  -> sample_report.html
