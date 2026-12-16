@@ -2,7 +2,7 @@
 
 A tool that finds where quantum-vulnerable public-key cryptography lives in an
 environment and reports the exposure, so migration to the NIST post-quantum
-standards can be planned. Built as a security portfolio project.
+standards can be planned.
 
 ## Why this matters
 
